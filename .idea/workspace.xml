@@ -5,9 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="49147d62-50d1-452b-82b4-c7905dff4787" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/cn/itnanls/simple/ConSumer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/cn/itnanls/simple/Producer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cn/itnanls/simple/Producer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/filter/ConSumer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/filter/Producer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/one2many/ConSumerone2many.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/one2many/Producer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/simple/ConSumer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/type/ConSumer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/type/Producer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/type/ProducerBatch.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cn/itnanls/simple/ConSumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/one2many/ConSumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cn/itnanls/simple/Producer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cn/lxylq7/simple/Producer.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -78,9 +85,18 @@
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true",
     "应用程序.ConSumer.executor": "Run",
-    "应用程序.Producer.executor": "Run"
+    "应用程序.ConSumerone2many.executor": "Run",
+    "应用程序.Producer.executor": "Run",
+    "应用程序.ProducerBatch.executor": "Run"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="cn.lxylq7.filter" />
+      <recent name="cn.lxylq7.type" />
+      <recent name="cn.lxylq7.one2many" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -97,7 +113,7 @@
       <option name="presentableId" value="Default" />
       <updated>1776218632975</updated>
       <workItem from="1776218634069" duration="25000" />
-      <workItem from="1776218711272" duration="1139000" />
+      <workItem from="1776218711272" duration="6498000" />
     </task>
     <servers />
   </component>
